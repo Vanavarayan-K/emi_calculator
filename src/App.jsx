@@ -413,7 +413,7 @@ export default function App() {
               onChange={setInterestRate}
               min={1}
               max={40}
-              step={0.05}
+              step={0.1}
               formatValue={(v) => `${v.toFixed(2)}%`}
               editable
               suffix="%"
@@ -423,7 +423,7 @@ export default function App() {
                 Rate basis
               </span>
               {[
-                { id: 'pa', label: 'Per annum (PA)' },
+                // { id: 'pa', label: 'Per annum (PA)' },
                 { id: 'pm', label: 'Per month (PM)' },
               ].map((opt) => (
                 <label key={opt.id} className="flex items-center gap-1.5 text-sm cursor-pointer" style={{ color: COLORS.ink, fontFamily: FONT_SANS }}>
@@ -437,9 +437,6 @@ export default function App() {
                   {opt.label}
                 </label>
               ))}
-              <span className="text-xs tabular-nums" style={{ color: COLORS.brassDeep, fontFamily: FONT_MONO }}>
-                = {ratePA.toFixed(2)}% p.a. / {ratePM.toFixed(2)}% p.m.
-              </span>
             </div>
             <div className="flex items-center justify-between mb-2">
               <div className="flex items-center gap-2">
